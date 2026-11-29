@@ -37,8 +37,11 @@ https://github.com/user-attachments/assets/9c8902fb-b4e0-406c-9f7c-67332fdd3580
 plaintext
 
 slider,AngleKp,0.5     ← 滑杆包：在线修改 PID 参数
+
 key,A,press            ← 按键包：App 按键事件
+
 joystick,-30,20,50,0   ← 摇杆包：前后行进 + 左右转向
+
 同时单片机以 [plot,...] 格式回传数据，App 端实时绘制波形曲线，辅助调参。
 
 保护机制
@@ -49,6 +52,7 @@ joystick,-30,20,50,0   ← 摇杆包：前后行进 + 左右转向
 平衡车置于水平硬质地面，上电后 OLED 显示校准信息
 手机蓝牙 App 连接 HC-05，通过摇杆遥控、滑杆在线调参
 按下车上按键 K1 启动 / 停止平衡控制
+
 参数整定
 AngleKp：站立纠正力度。过大高频哆嗦，过小软而扶不正
 AngleKi：补偿机械零点偏差。过大会暴冲，过小平衡点偏移
